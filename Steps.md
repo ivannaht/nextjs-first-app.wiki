@@ -26,3 +26,7 @@ module.exports = {
   //...
   plugins: [require('@tailwindcss/typography'), require('daisyui')],
 }
+
+9) Read documents on:
+https://daisyui.com/
+https://tailwindcss.com/
