@@ -12,4 +12,17 @@ Result: the server is started   http://localhost:3000
 ES7+ React/Redux/React-Native snippets v4.4.3
 ![Screenshot 2024-01-09 at 1 52 32 PM](https://github.com/ivannaht/nextjs-first-app/assets/59062196/2e0b69db-8281-4a70-95ec-fffcd10c85c0)
 
-5) Use rafce on page.tsx
+5) Use rafce on page.tsx (page.js)
+
+6) Create pages
+
+7) Install daisyUI:
+npm i -D daisyui@latest
+
+8) Then add daisyUI to your tailwind.config.js files:
+npm i @tailwindcss/typography
+
+module.exports = {
+  //...
+  plugins: [require("daisyui")],
+}
