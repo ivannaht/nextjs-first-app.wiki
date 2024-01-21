@@ -31,7 +31,14 @@ module.exports = {
 https://daisyui.com/
 https://tailwindcss.com/
 
-10) Add navigation
+10)Install plugging in VS
+Tailwind CSS IntelliSense
+![tailwind](https://github.com/ivannaht/nextjs-first-app/assets/59062196/d039b33f-d36f-4002-9256-3867a8e6c2f8)
 
-11) Add beautiful notifications to your React app with [react-hot-toast](https://github.com/timolins/react-hot-toast).
+
+11) Add navigation
+
+12) Add beautiful notifications to your React app with [react-hot-toast](https://github.com/timolins/react-hot-toast).
 npm install react-hot-toast
+
+
