@@ -30,3 +30,8 @@ module.exports = {
 9) Read documents on:
 https://daisyui.com/
 https://tailwindcss.com/
+
+10) Add navigation
+
+11) Add beautiful notifications to your React app with [react-hot-toast](https://github.com/timolins/react-hot-toast).
+npm install react-hot-toast
